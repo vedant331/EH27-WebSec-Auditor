@@ -17,6 +17,8 @@ This member prepares the designs and explains them clearly to TechMember, who bu
 - Does not need to attend fixed meetings or work at the same time as others.
 - Keeps all designs in one shared place, with clear names.
 - Completes the current phase before moving to the next one.
+- All four team members should install OWASP ZAP and learn its basic interface and scanning workflow, so everyone understands how scan results and alerts are produced. TechMember will learn the technical configuration and application integration in greater detail.
+- UIUXMember should understand how to view alerts, risk levels and scan reports in ZAP. This will help in designing clear screens for displaying findings. Use only authorised practice websites; active scanning must only be performed when explicitly permitted.
 
 ## Phase 1: Understanding the Project
 
@@ -27,8 +29,11 @@ This member prepares the designs and explains them clearly to TechMember, who bu
 - Think about the target users, such as website owners who may not know security terms.
 - List the main features: log in, enter an approved website, start a scan, see the findings and download a report.
 - Ask the team about anything that is unclear.
+- Install OWASP ZAP and explore its basic interface.
+- Understand the basic workflow of entering an authorised target, starting a scan and viewing alerts.
+- Learn the difference between passive scanning and active scanning. Active scanning must only be used when the target owner has explicitly permitted it.
 
-**Move on when:** UIUXMember can explain the project, its users and its main features in simple words.
+**Move on when:** UIUXMember can explain the project, its users and its main features in simple words, and understands the basic OWASP ZAP scanning workflow.
 
 ## Phase 2: Research and Inspiration
 
@@ -54,6 +59,7 @@ This member prepares the designs and explains them clearly to TechMember, who bu
 - Plan what the user sees while a scan is running, when it fails and when nothing is found.
 - Choose simple words for page names, buttons and messages.
 - Check with TechMember, in writing, that the plan is practical.
+- Use the basic understanding of OWASP ZAP alerts and risk levels to plan how scan findings should be presented clearly to users.
 
 **Move on when:** The pages, navigation and user steps are clear and agreed.
 

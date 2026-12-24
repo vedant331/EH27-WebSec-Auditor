@@ -17,6 +17,8 @@ The other three team members handle research, UI/UX design, documentation, datab
 - Does not need to attend fixed meetings or work at the same time as others.
 - Writes down questions clearly and tells the team if something is blocking the work.
 - Completes the current phase before moving to the next one.
+- All four team members should install OWASP ZAP and learn its basic interface and scanning workflow. TechMember is responsible for learning it in greater detail because the application will use it for security scanning.
+- Understand how to configure ZAP, run scans on authorised targets, review alerts and interpret scan results. Active scanning must only be used when the target owner has explicitly permitted it.
 
 ## Phase 1: Understanding the Project Requirements
 
@@ -27,8 +29,10 @@ The other three team members handle research, UI/UX design, documentation, datab
 - Go through the research shared by the team.
 - Note what is included in the project and what is not.
 - Ask the team about anything that is unclear.
+- Install OWASP ZAP and explore its interface, basic scanning workflow, alerts and reports.
+- Understand the difference between passive scanning and active scanning, and the permissions required before active scanning.
 
-**Move on when:** TechMember can explain the project in simple words and has no important questions left.
+**Move on when:** TechMember can explain the project in simple words, has no important questions left and understands the basic OWASP ZAP workflow.
 
 ## Phase 2: Planning the Development Work
 
@@ -39,6 +43,8 @@ The other three team members handle research, UI/UX design, documentation, datab
 - Divide the work into small tasks.
 - Decide the order of the tasks.
 - Share the plan with the team and consider their feedback.
+- Plan how OWASP ZAP will be connected to the backend and how its scan results will be processed by the application.
+- Check how the five selected vulnerability checks will be handled: Missing Security Headers, SQL Injection, Cross-Site Scripting (XSS), Cross-Site Request Forgery (CSRF) and Directory Listing. Do not assume ZAP will detect every check in every situation.
 
 **Move on when:** The plan is clear and the needed designs and database plan are ready.
 
@@ -52,6 +58,8 @@ The other three team members handle research, UI/UX design, documentation, datab
 - Build the part that performs the agreed security checks.
 - Build the part that creates the audit report.
 - Make sure that only approved websites can be scanned.
+- Configure and integrate OWASP ZAP with the backend to run scans on approved targets.
+- Process the alerts returned by ZAP and connect relevant findings to the application's risk levels, explanations and recommended fixes.
 - Check each part before starting the next one.
 - Share a short update after completing each part.
 
@@ -65,6 +73,7 @@ The other three team members handle research, UI/UX design, documentation, datab
 - Check that information moves correctly from one part to another.
 - Make sure that the findings on the page match the saved findings and the report.
 - Try the full process, from logging in to downloading the report.
+- Check that the OWASP ZAP scan starts correctly and that its relevant alerts are received and displayed by the application.
 - Tell the team when the application is ready for testing.
 
 **Move on when:** A user can complete the full process without help.
@@ -79,6 +88,7 @@ The other three team members handle research, UI/UX design, documentation, datab
 - Check each fix, then ask the team to test it again.
 - Keep a simple record of each problem and how it was fixed.
 - Avoid adding new features in this phase.
+- Check that ZAP scan results are handled correctly and that the application does not present unverified alerts as confirmed vulnerabilities.
 
 **Move on when:** No known problem stops the user from scanning, viewing findings or downloading the report.
 

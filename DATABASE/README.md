@@ -17,6 +17,8 @@ This member supports TechMember with clear plans and feedback. DatabaseQAMember 
 - Does not need to attend fixed meetings or work at the same time as others.
 - Keeps project documents in one shared place, with clear names.
 - Completes the current phase before moving to the next one.
+- All four team members should install OWASP ZAP and learn its basic interface and scanning workflow, so everyone understands how scan results and alerts are produced. TechMember will learn the technical configuration and application integration in greater detail.
+- DatabaseQAMember should understand how to open ZAP, view alerts, understand risk levels and review scan reports. Use only authorised practice websites and follow their testing permissions.
 
 ## Phase 1: Understanding the Project
 
@@ -27,8 +29,11 @@ This member supports TechMember with clear plans and feedback. DatabaseQAMember 
 - List everything the college expects the team to submit.
 - Note what is included in the project and what is not.
 - Ask the team about anything that is unclear.
+- Install OWASP ZAP and explore its basic interface.
+- Understand the basic workflow of entering an authorised target, starting a scan and viewing the alerts.
+- Learn the difference between passive scanning and active scanning. Active scanning must only be used when the target owner has explicitly permitted it.
 
-**Move on when:** DatabaseQAMember can explain the project and has a complete list of what must be submitted.
+**Move on when:** DatabaseQAMember can explain the project, has a complete list of what must be submitted and understands the basic OWASP ZAP scanning workflow.
 
 ## Phase 2: Database Planning
 
@@ -47,6 +52,7 @@ This member supports TechMember with clear plans and feedback. DatabaseQAMember 
 - Check the plan against the page designs from UIUXMember and the research from SecurityResearchMember.
 - Plan to store only the information that the application needs.
 - Share the plan, make agreed changes and give the final version to TechMember.
+- Explore the relevant OWASP ZAP alerts and compare them with the five vulnerability checks selected for the project: Missing Security Headers, SQL Injection, Cross-Site Scripting (XSS), Cross-Site Request Forgery (CSRF) and Directory Listing. Do not assume that ZAP will detect every check in every situation.
 
 **Move on when:** The team has approved the plan and TechMember has no open questions about it.
 
@@ -93,6 +99,7 @@ This member supports TechMember with clear plans and feedback. DatabaseQAMember 
 - Check that the same findings appear on the page, in the saved records and in the report.
 - Test scans only on the approved websites listed by SecurityResearchMember.
 - Record the actual result of every test.
+- Where permitted, compare the application's scan findings with the relevant OWASP ZAP alerts and available test evidence. Record differences clearly instead of assuming that either result is automatically correct.
 
 **Move on when:** Every planned test has been tried and its actual result is recorded.
 
